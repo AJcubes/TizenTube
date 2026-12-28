@@ -13,8 +13,8 @@
   "dependencies": {
     "adbhost": "^0.0.2",
     "chrome-remote-interface": "^0.25.7",
-    "express": "^4.22.2",
-    "node-fetch": "^2.7.0",
+    "express": "^5.0.0",
+    "node-fetch": "^3.0.0",
     "node-forge": "^1.4.0"
   },
   "devDependencies": {
